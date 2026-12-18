@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Human Physiology Simulator: The Immune System",
+  "description": "Graduate-level biomedical engineering simulator of the human immune system featuring an interactive 3D anatomical body map and a real-time 4th-order Runge-Kutta (RK4) coupled ODE solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
