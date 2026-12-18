@@ -15,6 +15,7 @@ import { OrganDetailSchematic } from './components/OrganDetailSchematic';
 import { QuantitativeSimulatorView } from './components/QuantitativeSimulatorView';
 import { EngineeringValidationView } from './components/EngineeringValidationView';
 import { AssessmentView, ReferencesView } from './components/AssessmentAndReferencesView';
+import { TechnicalReportView } from './components/TechnicalReportView';
 import { MathText } from './components/MathText';
 import {
   ArrowRight,
@@ -31,6 +32,7 @@ export type ScreenId =
   | 'screen6-scenarios'
   | 'screen7-engineering'
   | 'screen8-assessment'
+  | 'screen8b-report'
   | 'screen9-references';
 
 const NAV_ITEMS: { id: ScreenId; label: string }[] = [
@@ -42,6 +44,7 @@ const NAV_ITEMS: { id: ScreenId; label: string }[] = [
   { id: 'screen6-scenarios', label: 'Scenarios' },
   { id: 'screen7-engineering', label: 'Engineering' },
   { id: 'screen8-assessment', label: 'Assessment' },
+  { id: 'screen8b-report', label: 'Report' },
   { id: 'screen9-references', label: 'References' },
 ];
 
@@ -500,6 +503,11 @@ export default function App() {
             SCREEN 8 — INTERACTIVE LEARNING & ASSESSMENT
            ===================================================================== */}
         {activeScreen === 'screen8-assessment' && <AssessmentView />}
+
+        {/* =====================================================================
+            SCREEN 8B — TECHNICAL REPORT PDF VIEWER
+           ===================================================================== */}
+        {activeScreen === 'screen8b-report' && <TechnicalReportView />}
 
         {/* =====================================================================
             SCREEN 9 — REFERENCES & LIMITATIONS
